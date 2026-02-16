@@ -1,0 +1,21 @@
+{
+  "name": "auto-dev",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "shared",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run -ws build",
+    "dev:backend": "tsx packages/backend/src/index.ts",
+    "typecheck": "npm run -ws typecheck"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

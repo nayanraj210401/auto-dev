@@ -1,0 +1,29 @@
+{
+  "name": "@auto-dev/backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@auto-dev/shared": "0.1.0",
+    "@langchain/anthropic": "^0.3.15",
+    "@langchain/core": "^0.3.41",
+    "@langchain/ollama": "^0.2.0",
+    "@langchain/openai": "^0.4.3",
+    "better-sqlite3": "^11.7.0",
+    "dotenv": "^16.4.7",
+    "langchain": "^0.3.12",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/ws": "^8.18.1"
+  }
+}

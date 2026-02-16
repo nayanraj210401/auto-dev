@@ -1,0 +1,20 @@
+{
+  "name": "@auto-dev/extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@auto-dev/shared": "0.1.0"
+  },
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.0.0",
+    "@types/chrome": "^0.1.36",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.5"
+  }
+}
